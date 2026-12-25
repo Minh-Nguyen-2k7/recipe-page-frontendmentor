@@ -1,0 +1,163 @@
+@font-face {
+  font-family: Outfit;
+  src: url('assets/fonts/outfit/Outfit-VariableFont_wght.ttf') format('truetype');
+}
+@font-face {
+  font-family: YoungSerif;
+  src: url('assets/fonts/young-serif/YoungSerif-Regular.ttf') format('truetype');
+}
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+:root{
+    --white: hsl(0, 0%, 100%);
+    --stone-100: hsl(30, 54%, 90%);
+    --stone-150: hsl(30, 18%, 87%);
+    --stone-600: hsl(30, 10%, 34%);
+    --stone-900: hsl(24, 5%, 18%);
+    --brown-800: hsl(14, 45%, 36%);
+    --rose-800: hsl(332, 51%, 32%);
+    --rose-50: hsl(330, 100%, 98%);
+}
+
+body main{
+    min-height: 100vh;
+    background-color: var(--stone-100);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    background-color: var(--white);
+    width: 50%;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    min-width: 320px;
+}
+
+.card .img-omelette{
+    width: 100%;
+    object-fit: cover;
+    border-radius: 0.5rem;
+}
+
+.card h1{
+    font-family: YoungSerif, 'Times New Roman', Times, serif;
+    font-weight: 400;
+}
+
+.card .recipe-description, li, .nutrition-label, .nutrition-description{
+    font-family: Outfit, 'Times New Roman', Times, serif;
+    font-weight: 400;
+    color: var(--stone-600);
+}
+
+h2{
+    color: var(--rose-800);
+    font-family: YoungSerif, 'Times New Roman', Times, serif;
+    font-weight: 400;
+}
+
+.preparation-time{
+    background-color: var(--rose-50);
+    padding: 1rem;
+    border-radius: 1rem;
+}
+
+.preparation-time h2{
+    font-family: Outfit, 'Times New Roman', Times, serif;
+    font-weight: 600;
+    font-size: 1.2rem;
+    margin-inline-start: 0.5rem;
+}
+
+.preparation-time ul{
+    margin-left: 1rem;
+}
+
+ul, ol{
+    padding: 0 1rem 1rem 1rem;
+    margin-inline-start: 0.2rem;
+}
+
+li::marker{
+    color: var(--rose-800);
+    font-size: 0.8rem;
+}
+
+.label{
+    font-weight: 700;
+}
+
+li{
+    margin-block-start: 1rem;
+}
+
+.gap{
+    margin-inline-start: 1rem;
+    display: block;
+}
+
+.ingredients h2, .ingredients li::marker, .instructions h2, .instructions li::marker, .nutrition h2{
+    color: var(--brown-800);
+    font-weight: 400;
+}
+
+.instructions li::marker {
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.ingredients, .instructions{
+    border-bottom: 1px solid var(--stone-100);
+    padding: 1rem;
+}
+
+.nutrition-table{
+    display: flex;
+    flex-direction: column;    
+}
+.nutrition-row{
+    display: block;
+}
+
+.nutrition-table {
+    width: 100%;
+}
+
+.nutrition-row, .nutrition-row-last {
+    display: flex;
+    align-items: center;
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--stone-100);
+}
+
+.nutrition-label,
+.nutrition-value {
+    flex: 1;
+}
+
+.nutrition-value {
+    font-family: Outfit, 'Times New Roman', Times, serif;
+    font-weight: 700;
+    color: var(--brown-800);
+}
+
+.nutrition-label{
+    margin-inline-start: 2rem;
+}
+
+.nutrition-row-last{
+    border-bottom: none;
+}
+
+.nutrition .nutrition-description{
+    margin-block: 1rem;
+}
